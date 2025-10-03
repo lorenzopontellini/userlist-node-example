@@ -1,0 +1,20 @@
+# Node modules
+node_modules/
+
+# Logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# MacOS
+.DS_Store
+
+# Environment variables (se presenti)
+.env
+
+# Build output (per frontend Vue)
+dist/
+
+# IDE/editor config
+.vscode/
+.idea/
